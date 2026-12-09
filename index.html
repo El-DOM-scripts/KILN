@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KILN - Código crudo a una app</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top">
+<pre id="header">Créditos a: eldommx - Tiktok
+KILN v1.0-BETA | "Código crudo a una app"
+COMPILACION DE PRUEBA PARA USUARIOS DE GITHUB | ESTADO: LISTO</pre>
+<pre id="stats">APKs entregadas: --
+Usuarios activos: --</pre>
+<pre id="statusbar">PING: -- | GITHUB: (sin sesión) | FASE: inactivo</pre>
+<pre id="timer" hidden></pre>
+</div>
+<div id="log" aria-live="polite"></div>
+<div id="bottom">
+<div id="perm" hidden>
+<button type="button" id="permYes">[S] PERMITIR</button>
+<button type="button" id="permNo">[N] DENEGAR</button>
+</div>
+<div id="actions">
+<button type="button" data-cmd="login">[L] LOGIN</button>
+<button type="button" data-cmd="subir">[U] SUBIR PAQUETE</button>
+<button type="button" data-cmd="retry">[R] REINTENTAR</button>
+<button type="button" data-cmd="logout">[X] LOGOUT</button>
+<button type="button" data-cmd="clear">[C] LIMPIAR LOG</button>
+<button type="button" data-cmd="help">[H] AYUDA</button>
+</div>
+<div id="prompt"><label for="cmd">C:\&gt;</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+</div>
+<input type="file" id="file" accept=".zip,.7z" hidden>
+<script src="app.js"></script>
+</body>
+</html>
